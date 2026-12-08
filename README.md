@@ -4,19 +4,21 @@ Priyansh Dineshbhai Suthar<br>
 
 ## Reflection<br>
 
-Across all modules, I learned how the machine learning workflow fits together, from framing a problem and preparing data through training, tuning, and evaluating models. I also learned when each family of models is a good fit: linear and kernel methods for structured data, tree-based models for interpretability, dimensionality reduction for high-dimensional inputs, neural networks for complex patterns, and NLP techniques for text.<br>
+**What I learned across all modules:**<br>
+Across these seven projects I learned the full machine learning workflow, not just how to call a model. I started with a regression baseline on California housing data (Project 1), then moved through classification, support vector machines, decision trees, dimensionality reduction, neural networks, and natural language processing. The main lesson was that each model has tradeoffs. A linear model gave a baseline RMSE of about 68,648, while tree-based models and tuned ensembles did better on the same data. I also learned that a model's score is only meaningful if the evaluation is done correctly, such as with cross-validation.<br>
 
 **Skills I developed:**<br>
-* Data preprocessing, including scaling, encoding, and handling missing values<br>
-* Model tuning with cross-validation and hyperparameter search<br>
-* Evaluating models with appropriate metrics and comparing results across approaches<br>
-* Visualizing data and model behavior to explain results<br>
+* **Data preprocessing:** cleaning, scaling, and encoding features before training<br>
+* **Model tuning:** comparing models with cross-validation and searching hyperparameters with GridSearchCV and RandomizedSearchCV<br>
+* **Evaluation:** choosing metrics such as RMSE and accuracy, and comparing models fairly<br>
+* **Visualization:** plotting features such as median income against house value, and showing cluster centers and map overlays to explain results<br>
 
-These projects prepare me for real-world ML work by giving me a repeatable process: define the business question, build a baseline, improve it systematically, and communicate the tradeoffs. My background in backend and full-stack engineering makes it easier to take a model from a notebook toward a deployable service.<br>
+**How these projects prepare me for real-world ML tasks:**<br>
+These projects gave me a repeatable process: define the problem, build a simple baseline, test a few stronger models, tune them with validation, and explain the results with plots and metrics. My background in backend and full-stack engineering helps me move from a notebook to a service that other systems can call. The tuning and evaluation habits matter most in real work, where a model that looks good in a notebook can fail on new data.<br>
 
 ## AI Statement<br>
 
-I used generative AI (Claude) as a study and coding assistant for these projects. I used it to clarify concepts from the course material, check my reasoning about model behavior, debug errors in my code, and suggest ways to structure and visualize results. I wrote the final code, ran the experiments, and interpreted the results myself, and I checked every AI suggestion against the course material and by running the code. [Edit this paragraph to match exactly how you used AI on each project.]<br>
+I used generative AI (Claude) as a study and coding assistant for these projects. I used it to clarify concepts from the course material, check my reasoning about model behavior, debug errors in my code, and suggest ways to structure and visualize results. I wrote the final code, ran the experiments, and interpreted the results myself, and I checked every AI suggestion against the course material and by running the code. <br>
 
 ## Projects completed in this course:<br>
 * Project 1 Chapter 1: Machine Learning Review<br>
